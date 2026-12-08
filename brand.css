@@ -1,0 +1,45 @@
+/* Three-D Agencies brand palette: orange, white, and navy blue. */
+:root {
+  --ink: #102b46;
+  --muted: #52677b;
+  --line: #d7e0e8;
+  --paper: #ffffff;
+  --soft: #f2f6fa;
+  --brand: #ed7d18;
+  --brand-dark: #bd5708;
+  --focus: #155e9a;
+}
+
+body { color: var(--ink); background: var(--paper); }
+a { color: var(--brand-dark); }
+.site-header { background: rgba(255, 255, 255, .98); border-bottom-color: var(--line); }
+.primary-nav a:hover, .footer-links a:hover { color: var(--brand-dark); }
+.button-primary, .assistant-launcher { color: #fff; background: var(--brand); }
+.button-primary:hover, .assistant-launcher:hover { background: var(--brand-dark); }
+.button-secondary { color: var(--ink); border-color: #9aabba; }
+.count { color: var(--brand-dark); }
+.hero, .tools-section { background: #f2f6fa; }
+.eyebrow, .product-category { color: var(--brand-dark); }
+.filter-button.is-active { color: #fff; background: var(--ink); border-color: var(--ink); }
+.filter-button:hover, .icon-button:hover { background: var(--soft); }
+.product-card:hover { border-color: var(--brand); }
+.tool-note { border-top: 3px solid var(--brand); }
+.site-footer { color: #fff; background: var(--ink); }
+.site-footer a { color: #fff; }
+.dialog-header { border-bottom-color: var(--line); }
+.bom-match { border-left-color: #26734d; }
+.bom-unmatched { border-left-color: var(--brand-dark); }
+.assistant-dialog { width: min(520px, calc(100% - 24px)); }
+.assistant-welcome { padding: .8rem 1rem; border-left: 4px solid var(--brand); border-radius: 6px; background: var(--soft); color: var(--ink); }
+.guide-prompts { display: flex; flex-wrap: wrap; gap: .5rem; margin: .75rem 0 1rem; }
+.guide-prompt { min-height: 38px; padding: .4rem .75rem; border: 1px solid #aebdca; border-radius: 999px; background: #fff; color: var(--ink); font-size: .9rem; font-weight: 650; cursor: pointer; }
+.guide-prompt:hover { border-color: var(--brand); background: #fff7ef; }
+.guide-prompt:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+.assistant-product { border-bottom-color: var(--line); }
+.text-button { color: var(--brand-dark); }
+.product-placeholder { color: var(--ink); background: var(--soft); }
+@media (max-width: 540px) {
+  .assistant-launcher { right: .75rem; bottom: .75rem; }
+  .guide-prompts { gap: .4rem; }
+  .guide-prompt { font-size: .84rem; }
+}
