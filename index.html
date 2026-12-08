@@ -3,16 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Browse Three-D Agencies electrical cable accessories, tools and test equipment. Search products, build a quote list and ask the product guide.">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Three-D Agencies | Electrical Supply Catalog">
-  <meta property="og:description" content="Browse electrical cable accessories, tools and test equipment. Build a quote list and contact sales for current details.">
-  <title>Electrical Supply Catalog | Three-D Agencies</title>
+  <meta name="description" content="Three-D Agencies electrical supplies, tools and cable accessories. Browse our catalogue and contact our team.">
+  <title>Three-D Agencies | Home</title>
   <link rel="icon" href="assets/logos/threed-cable-accessories-logo.webp" type="image/webp">
   <link rel="stylesheet" href="site.css">
   <link rel="stylesheet" href="brand.css">
+  <link rel="stylesheet" href="catalogue.css">
+  <script src="catalog-data.js" defer></script>
   <script src="app.js" defer></script>
-  <script src="product-guide.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -20,44 +18,20 @@
     <div class="header-inner wrap">
       <a class="brand" href="index.html" aria-label="Three-D Agencies home"><img src="assets/logos/threed-cable-accessories-logo.webp" width="180" height="56" alt="Three-D Agencies"></a>
       <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="mobileNav"><span aria-hidden="true">☰</span><span class="menu-toggle-text">Menu</span></button>
-      <nav class="primary-nav" aria-label="Main navigation">
-        <a href="#catalog">Products</a>
-        <a href="specials.html">Specials information</a>
-        <a href="mailto:sales@three-d.co.za">Contact sales</a>
-      </nav>
-      <button class="button button-primary quote-link" id="quoteOpen" type="button" aria-label="Open quote list">Quote <span class="count" id="cartBadge">0</span></button>
+      <nav class="primary-nav" aria-label="Main navigation"><a aria-current="page" href="index.html">Home</a><a href="products.html">Products</a><a href="#contact">Contact</a><a href="specials.html">Specials</a></nav>
     </div>
-    <nav class="mobile-nav wrap" id="mobileNav" hidden aria-label="Mobile navigation">
-      <a href="#catalog">Browse products</a><a href="specials.html">Specials information</a><a href="mailto:sales@three-d.co.za">Email sales</a><a href="tel:+27113923804">Call +27 (11) 392-3804</a>
-    </nav>
+    <nav class="mobile-nav wrap" id="mobileNav" hidden aria-label="Mobile navigation"><a href="index.html">Home</a><a href="products.html">Products</a><a href="#contact">Contact</a><a href="specials.html">Specials</a></nav>
   </header>
   <main id="main">
     <section class="hero"><div class="wrap hero-inner">
-      <p class="eyebrow">Three-D Agencies · Product catalogue</p>
+      <p class="eyebrow">Three-D Agencies</p>
       <h1>Electrical supplies,<br>made easier to find.</h1>
-      <p class="hero-copy">Browse cable accessories, tools and test equipment. Add products to a quote list, then contact our sales team to confirm current price and availability.</p>
-      <div class="hero-actions"><a class="button button-primary" href="#catalog">Browse the catalogue</a><a class="button button-secondary" href="mailto:sales@three-d.co.za?subject=Product%20enquiry">Contact sales</a></div>
-      <p class="hero-note">Catalog prices and availability are indicative demo content and need confirmation with sales.</p>
+      <p class="hero-copy">Find cable accessories, tools and test equipment for your work. Browse product details and contact our team to confirm the right item, current price and availability.</p>
+      <div class="hero-actions"><a class="button button-primary" href="products.html">Explore products</a><a class="button button-secondary" href="#contact">Contact our team</a></div>
     </div></section>
-    <section class="catalog wrap" id="catalog" aria-labelledby="catalogTitle">
-      <div class="section-heading"><div><p class="eyebrow">Browse products</p><h2 id="catalogTitle">Product catalogue</h2><p class="muted">Filter by category or search by name, SKU and listed specifications.</p></div><p class="result-count" id="productCount" aria-live="polite"></p></div>
-      <div class="search-row catalog-search"><label class="search-label" for="searchInput">Search products</label><div class="search-box"><span aria-hidden="true">⌕</span><input id="searchInput" type="search" placeholder="Product, SKU or specification" autocomplete="off"><button id="clearSearchBtn" type="button" aria-label="Clear search" hidden>×</button></div></div>
-      <div class="filters" id="categoryFilters" aria-label="Filter by product category"></div>
-      <div class="product-grid" id="productGrid" aria-live="polite"></div>
-    </section>
-    <section class="spotlight wrap" aria-labelledby="pliersTitle">
-      <div class="spotlight-image"><img src="assets/images/pliers.jpeg" width="480" height="360" loading="lazy" alt="Strain Relief Pliers LY205"></div>
-      <div class="spotlight-copy"><p class="eyebrow">Featured product</p><h2 id="pliersTitle">Strain Relief Pliers LY205</h2><p>Browse the catalogue for listed product details. Confirm specifications and suitability with Three-D Agencies before ordering.</p><button class="button button-secondary" type="button" data-details="LY205">View product details</button></div>
-    </section>
-    <section class="tools-section" aria-labelledby="toolsTitle"><div class="wrap tools-grid"><div><p class="eyebrow">Planning tools</p><h2 id="toolsTitle">Build a quote list from your BOM</h2><p>Paste product names or SKUs to find catalogue matches and add them to your quote list.</p><button class="button button-primary" id="bomOpen" type="button">Open BOM helper</button></div><aside class="tool-note"><h3>Need help finding an item?</h3><p>Ask the local product guide to search this catalogue.</p><button class="button button-secondary" id="assistantOpenInline" type="button">Ask the product guide</button></aside></div></section>
+    <section class="home-feature wrap"><div><p class="eyebrow">Browse with confidence</p><h2>Find the product you need</h2><p>Explore the catalogue by category, search by product name or SKU, and open a dedicated details page for each listed product.</p><a class="button button-primary" href="products.html">View the product catalogue</a></div><div class="home-feature-mark" aria-hidden="true">3D</div></section>
+    <section class="contact-section" id="contact"><div class="wrap contact-inner"><div><p class="eyebrow">Contact</p><h2>Need help or a current quote?</h2><p>Our team can confirm current pricing, availability, specifications and product suitability.</p></div><div class="contact-actions"><a class="button button-primary" href="mailto:sales@three-d.co.za">Email sales</a><a class="button button-secondary" href="tel:+27113923804">Call +27 (11) 392-3804</a></div></div></section>
   </main>
-  <footer class="site-footer"><div class="wrap footer-inner"><div><strong>Three-D Agencies</strong><p>Questions about products, current prices or availability? Please contact the sales team directly.</p></div><div class="footer-links"><a href="mailto:sales@three-d.co.za">sales@three-d.co.za</a><a href="tel:+27113923804">+27 (11) 392-3804</a><a href="specials.html">Specials information</a></div></div></footer>
-
-  <button class="assistant-launcher" id="assistantOpen" type="button" aria-haspopup="dialog" aria-controls="assistantDialog"><span class="assistant-avatar" aria-hidden="true">3D</span><span>Ask the product guide</span></button>
-
-  <dialog class="dialog product-dialog" id="productDialog" aria-labelledby="detailTitle"><div class="dialog-header"><h2 id="detailTitle">Product details</h2><button class="icon-button" type="button" data-close="productDialog" aria-label="Close product details">×</button></div><div class="detail-content" id="detailContent"></div></dialog>
-  <dialog class="dialog side-dialog" id="quoteDialog" aria-labelledby="quoteTitle"><div class="dialog-header"><h2 id="quoteTitle">Your quote list</h2><button class="icon-button" type="button" data-close="quoteDialog" aria-label="Close quote list">×</button></div><div class="cart-items" id="cartItems" tabindex="-1"></div><div class="quote-footer"><p class="cart-total"><span>Indicative total</span><strong id="cartTotal">R0.00</strong></p><p class="price-note">Listed prices are indicative demo values; confirm current prices and availability with sales.</p><a class="button button-primary button-wide" id="sendQuote" href="mailto:sales@three-d.co.za">Email quote enquiry</a></div></dialog>
-  <dialog class="dialog side-dialog" id="bomDialog" aria-labelledby="bomTitle"><div class="dialog-header"><h2 id="bomTitle">BOM helper</h2><button class="icon-button" type="button" data-close="bomDialog" aria-label="Close BOM helper">×</button></div><div class="dialog-body"><label for="bomInput">Paste product names or SKUs</label><textarea id="bomInput" rows="6" placeholder="For example: 2 x LY205"></textarea><button class="button button-primary" id="parseBom" type="button">Find catalogue matches</button><div class="bom-results" id="bomResults" aria-live="polite"></div><button class="button button-secondary" id="addBomItems" type="button" hidden>Add matched items to quote</button></div></dialog>
-  <dialog class="dialog side-dialog assistant-dialog" id="assistantDialog" aria-labelledby="assistantTitle"><div class="dialog-header"><h2 id="assistantTitle">Three-D product guide</h2><button class="icon-button" type="button" data-close="assistantDialog" aria-label="Close product guide">×</button></div><div class="dialog-body"><p class="assistant-welcome">Hi! I’m the Three-D product guide. I can look up products in this catalogue by name, SKU, category, or specification.</p><div class="guide-prompts" aria-label="Try asking about a product"><button type="button" class="guide-prompt" data-guide-query="multimeter">Find a multimeter</button><button type="button" class="guide-prompt" data-guide-query="cable gland">Find cable glands</button><button type="button" class="guide-prompt" data-guide-query="heatshrink">Find heatshrink</button><button type="button" class="guide-prompt" data-guide-query="crimping tool">Find a crimping tool</button></div><p class="small">I use the product catalogue on this site. I don’t have live stock information or provide verified technical/safety advice; please confirm details with sales.</p><form id="assistantForm"><label for="assistantInput">What product are you looking for?</label><div class="inline-form"><input id="assistantInput" type="search" placeholder="Try ‘multimeter’ or a SKU" required><button class="button button-primary" type="submit">Search</button></div></form><div class="assistant-answer" id="assistantAnswer" aria-live="polite"></div></div></dialog>
+  <footer class="site-footer"><div class="wrap footer-inner"><div><strong>Three-D Agencies</strong><p>Product information and catalogue prices are indicative. Confirm details with sales before ordering.</p></div><div class="footer-links"><a href="mailto:sales@three-d.co.za">sales@three-d.co.za</a><a href="tel:+27113923804">+27 (11) 392-3804</a><a href="specials.html">Specials</a></div></div></footer>
 </body>
 </html>
